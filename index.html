@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animal Sounds · Support</title>
+<meta name="description" content="Support for Animal Sounds, a free iPhone app where children meet 476 animals from every continent and hear their real calls.">
+<style>
+  :root {
+    --bg: #fdfaf3; --card: #ffffff; --text: #2b2a33; --muted: #6b6878;
+    --accent: #2f8f5b; --accent-soft: #e6f4ec; --line: #ece6d8;
+    --c1: #ff8a5b; --c2: #ffc94a; --c3: #5bc0eb; --c4: #9bc53d; --c5: #c77dff;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17161c; --card: #211f28; --text: #f1eff6; --muted: #a9a5b6;
+      --accent: #6fd39b; --accent-soft: #1f3329; --line: #34313e;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 ui-rounded, -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+    padding: 0 16px;
+  }
+  main { max-width: 680px; margin: 0 auto; padding-block: 48px 64px; }
+  a { color: var(--accent); }
+  .hero { text-align: center; margin-bottom: 40px; }
+  .globe { font-size: 64px; line-height: 1; }
+  h1 { font-size: 38px; line-height: 1.15; margin: 12px 0 8px; }
+  .tagline { color: var(--muted); font-size: 19px; margin: 0 auto; max-width: 30em; }
+  .stripe { display: flex; height: 6px; border-radius: 3px; overflow: hidden; max-width: 220px; margin: 24px auto 0; }
+  .stripe span { flex: 1; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 0 0 40px; padding: 0; list-style: none; }
+  .facts li { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; }
+  .facts b { display: block; font-size: 17px; }
+  .facts span { color: var(--muted); font-size: 15px; }
+  h2 { font-size: 24px; margin: 40px 0 12px; }
+  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 18px; margin: 8px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 4px; }
+  .contact { background: var(--accent-soft); border-radius: 18px; padding: 20px 22px; }
+  .contact p { margin: 0 0 6px; }
+  .contact p:last-child { margin: 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="globe" aria-hidden="true">🌍</div>
+    <h1>Animal Sounds</h1>
+    <p class="tagline">Tap a continent, meet its animals and hear their real calls. A free iPhone app for curious kids.</p>
+    <div class="stripe" aria-hidden="true">
+      <span style="background:var(--c1)"></span><span style="background:var(--c2)"></span><span style="background:var(--c3)"></span><span style="background:var(--c4)"></span><span style="background:var(--c5)"></span>
+    </div>
+  </header>
+
+  <ul class="facts">
+    <li><b>🐾 476 animals</b><span>from all seven continents, each with a photo</span></li>
+    <li><b>🎧 Real recordings</b><span>shared by nature recordists and sound archives</span></li>
+    <li><b>❓ Sound quiz</b><span>hear a call and guess who is making it</span></li>
+    <li><b>🗣️ 44 languages</b><span>switch any time with the flag button</span></li>
+    <li><b>✈️ Works offline</b><span>everything is inside the app</span></li>
+    <li><b>🔒 Free, no ads</b><span>no purchases, no tracking, no data collected</span></li>
+  </ul>
+
+  <h2>Questions</h2>
+
+  <details>
+    <summary>I can't hear any sound.</summary>
+    <p>Turn up the volume with the buttons on the side of the iPhone. The app plays sound even when the silent switch is on. If Bluetooth headphones or a speaker are connected, the sound goes there.</p>
+  </details>
+
+  <details>
+    <summary>How do I change the language?</summary>
+    <p>Tap the flag button on the map screen and pick a language. The app starts in your iPhone's language when it supports it.</p>
+  </details>
+
+  <details>
+    <summary>Why does the app ask a maths question?</summary>
+    <p>That's the parental gate. Links that leave the app (sources, licences, contact, this website) first ask a multiplication question, so young children don't end up in Safari or Mail by accident.</p>
+  </details>
+
+  <details>
+    <summary>Where do the sounds and photos come from?</summary>
+    <p>The recordings come from Wikimedia Commons, iNaturalist, xeno-canto, the Animal Sound Archive of the Museum für Naturkunde Berlin and the US National Park Service, and the photos from Wikimedia Commons, all shared under open licences by their authors. In the app, tap ℹ️ to see who made each recording and photo, under which licence. Some recordings may only be used non-commercially, which is one reason the app will always stay free.</p>
+  </details>
+
+  <details>
+    <summary>I found a wrong animal name or sound.</summary>
+    <p>Thank you, please tell me! Write which animal it is and, for a name, which language you are using. Some names in less common languages were translated by a computer, and help from native speakers is very welcome.</p>
+  </details>
+
+  <details>
+    <summary>Does the app collect any data?</summary>
+    <p>No. Read the <a href="privacy.html">privacy policy</a> for the details.</p>
+  </details>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Questions, bug reports or ideas for new animals:</p>
+    <p><b>contact@harangus.de</b> (<a href="mailto:contact@harangus.de?subject=Animal%20Sounds">write an email</a>)</p>
+  </div>
+
+  <footer>
+    Made by Calin Harangus · <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
